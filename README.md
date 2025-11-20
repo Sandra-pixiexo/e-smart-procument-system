@@ -1,23 +1,28 @@
-# Smart E-Procurement System
+# Smart e-Procurement and Vendor Scoring System for SMEs
 
-A comprehensive e-procurement platform designed for agricultural supply chains, connecting farmers, transporters, vendors, and administrators in a seamless digital marketplace.
+A comprehensive procurement and vendor management solution designed for Small and Medium Enterprises (SMEs), featuring advanced vendor scoring and performance analytics.
 
 ## Features
 
-### Core Functionality
-- **User Management**: Multi-role system (Admin, Farmer, Transporter, Vendor)
-- **Tender Management**: Create, bid on, and manage procurement tenders
-- **Transport Management**: Request, track, and manage transportation
-- **Payment System**: Mobile money integration (M-Pesa, Airtel Money)
-- **Quality Reporting**: Track and manage quality issues
-- **Analytics Dashboard**: Comprehensive reporting and insights
-- **Notifications**: Real-time alerts and updates
+### Core Procurement
+- **Vendor Management**: Comprehensive vendor onboarding and management
+- **Purchase Requisition**: Streamlined purchase request workflow
+- **RFQ & Bidding**: Create and manage requests for quotations
+- **Purchase Orders**: Generate and track purchase orders
+- **Invoice Processing**: Automated invoice matching and approval
+
+### Vendor Scoring System
+- **Performance Metrics**: Track vendor performance across multiple dimensions
+- **Quality Assessment**: Score vendors based on product/service quality
+- **Delivery Performance**: Monitor on-time delivery metrics
+- **Financial Health**: Assess vendor financial stability
+- **Compliance Tracking**: Ensure vendor compliance with regulations
 
 ### Advanced Features
-- **GPS Tracking**: Real-time location tracking for transport
-- **Route Optimization**: Smart route planning for transporters
-- **Wallet System**: Digital wallet for payments and transactions
-- **Two-Factor Authentication**: Enhanced security with 2FA
+- **Analytics Dashboard**: Real-time procurement insights
+- **Automated Alerts**: Notifications for critical events
+- **Document Management**: Centralized document repository
+- **Integration Ready**: API support for ERP and accounting systems
 - **Email Verification**: Account verification system
 - **Password Reset**: Secure password recovery
 - **Data Export**: Export reports in CSV, JSON, PDF formats

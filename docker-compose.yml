@@ -1,0 +1,63 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: smart-eprocurement-app
+    restart: unless-stopped
+    working_dir: /var/www
+    volumes:
+      - .:/var/www
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+      - mailhog
+    networks:
+      - smart-eprocurement
+
+  db:
+    image: mysql:8.0
+    container_name: smart-eprocurement-db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: smart_eprocurement
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: smart_user
+      MYSQL_PASSWORD: smart_password
+    volumes:
+      - dbdata:/var/lib/mysql
+    ports:
+      - "3306:3306"
+    networks:
+      - smart-eprocurement
+
+  redis:
+    image: redis:alpine
+    container_name: smart-eprocurement-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    networks:
+      - smart-eprocurement
+
+  mailhog:
+    image: mailhog/mailhog
+    container_name: smart-eprocurement-mailhog
+    ports:
+      - "1025:1025" # SMTP
+      - "8025:8025" # Web UI
+    networks:
+      - smart-eprocurement
+
+volumes:
+  dbdata:
+  redisdata:
+
+networks:
+  smart-eprocurement:
+    driver: bridge
